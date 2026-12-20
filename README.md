@@ -58,7 +58,7 @@ Requirements: Node >= 18.
 ```bash
 git clone https://github.com/haaarshsingh/kmenu
 cd kmenu
-bun install # or npm install / pnpm install
+bun install
 
 # develop example app and packages
 bun run dev
